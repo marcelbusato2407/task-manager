@@ -1,0 +1,32 @@
+CRITICAL - 2026-08-22 15:06:32 --> Error: Cannot use object of type stdClass as array
+[Method: PUT, Route: tasks]
+in APPPATH/Controllers/TaskController.php on line 31.
+ 1 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\TaskController->update()
+ 2 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TaskController))
+ 3 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/marcelbusato/Estudos/PHP/task-manager/public/index.php')
+CRITICAL - 2026-08-22 17:00:20 --> TypeError: CodeIgniter\Controller::validateData(): Argument #1 ($data) must be of type array, stdClass given, called in /Users/marcelbusato/Estudos/PHP/task-manager/app/Controllers/TaskController.php on line 79
+[Method: PUT, Route: tasks/6]
+in SYSTEMPATH/Controller.php on line 147.
+ 1 APPPATH/Controllers/TaskController.php(79): CodeIgniter\Controller->validateData(Object(stdClass), [...])
+ 2 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\TaskController->update('6')
+ 3 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TaskController))
+ 4 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/marcelbusato/Estudos/PHP/task-manager/public/index.php')
+CRITICAL - 2026-08-22 17:01:02 --> TypeError: CodeIgniter\Controller::validateData(): Argument #1 ($data) must be of type array, stdClass given, called in /Users/marcelbusato/Estudos/PHP/task-manager/app/Controllers/TaskController.php on line 79
+[Method: PUT, Route: tasks/6]
+in SYSTEMPATH/Controller.php on line 147.
+ 1 APPPATH/Controllers/TaskController.php(79): CodeIgniter\Controller->validateData(Object(stdClass), [...])
+ 2 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\TaskController->update('6')
+ 3 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TaskController))
+ 4 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/marcelbusato/Estudos/PHP/task-manager/public/index.php')
